@@ -1,0 +1,437 @@
+﻿{
+  "da2baaee80d0511223a1d8671d63653f3b299096": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or grammar error issues."
+  },
+  "8a5d9e022e1d08792fad247790564c0e2915c17b": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor does it have a clinical leak or grammatical error. The phrasing is natural and the labels are supported by the emotional tone of the text."
+  },
+  "89e6154920042ea19f6aa196fc9e674a3f66df3c": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "83a6be493b185c1c663766f67244b06058beabcc": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal diary entry with no robotic or unnatural phrasing."
+  },
+  "99f72bc1d3d5312c52a6a0511ba55072cd7646c9": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor is it a literal translation from English."
+  },
+  "fdf533a01f0eeb9637e3f6a4c318e0baf4e8ea0c": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "67316a058ac9e189f8c0c61cb8e60c82d970564c": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor is it a literal translation from English."
+  },
+  "bf81e40e21d09ab4911b11e1f88a7f487e2a42cb": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor is it a literal translation from English, nor does it contain clinical terms or grammar errors."
+  },
+  "ebef1a16477d0990170cb015bc71de66c5507e44": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural Hebrew expression of frustration and uncertainty, with no obvious issues or red flags."
+  },
+  "53643e910bc690880663908d6c2f97d37497529d": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural Hebrew tweet with no robotic or clinical language, and the phrasing is typical of everyday conversation."
+  },
+  "f25525fd438e99b7805c56b6dfeab571059e0ab5": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal statement with no robotic or templated language, nor any clinical terms. The phrasing is also not unnatural for a Hebrew native speaker."
+  },
+  "77bea3148a99d450871089bb0f68e91f5bfd7a2f": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "93fb61b57b6c2a4e2b2d7834828422276eda501c": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor is it a literal translation from English. It appears to be a natural Hebrew diary entry with no clinical or grammatical issues."
+  },
+  "a4943a72b559747865da72c015d08b715d2039a0": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural Hebrew tweet about sleep disturbance, without any unnatural robotic or clinical language."
+  },
+  "842256461098e4cc911481255ac72d3d4ea813d4": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor is it a literal translation from English."
+  },
+  "2e8f27af8618be2985e5885a5821c2d61d3da441": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "0ade8e7881983150b6d11baba7a06f3070f9224c": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "72b1a0bf0b455430c8571deebc705796fa7085ec": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural conversation between two people, with no obvious robotic or clinical language."
+  },
+  "951bf9ae66141948b0612f10c10da78bd99d5dc2": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural diary entry with no unnatural robotic or clinical language, and the phrasing is typical of Hebrew native speakers."
+  },
+  "43d057f0d7788ef316eacea6351f4740265da0b2": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "7fcee8a1cf4115093097986ff56f9ef87be175e0": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "4652e70f0961ba619a6f5064c90a27caa0118dca": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic language, nor is it a literal translation from English."
+  },
+  "aeaeb0e861eeb1f604fac962ede4702969b7477b": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal statement with no robotic or clinical language."
+  },
+  "fe1f699f5d746424170da58d63ee38f2755fe86a": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "060530aece2cea6916038ebfc075b8b92c791bf4": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal reflection with no unnatural robotic or clinical language."
+  },
+  "7ba7bdcd376f6cca48188a5114c1b2e8d620d2c5": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural expression of the author's thoughts, without any robotic or unnatural phrasing."
+  },
+  "94669041a7544776cef0cb00b5a7f94579f264d0": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "adc3eb375ace250ad5095f23b23a69c43ab0b382": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal statement about having issues with public buildings."
+  },
+  "03758f6d60d816096fa5d434f31f59bbd06cb8c9": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or grammar error issues."
+  },
+  "0e4d8525b5b80cca3da3137a1d0bf3693f83dc65": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural diary entry with no robotic or unnatural phrasing, and does not contain any clinical terms or invented Hebrew words."
+  },
+  "2ffdccf7d2c4f072ba1da75a9d5e9c22308b6715": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a personal reflection with no unnatural robotic or clinical language, and the phrasing is natural for a Hebrew native speaker."
+  },
+  "39d5f4ce9ef2fef501941dc3e8483a021d22ae9b": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural conversation on WhatsApp, with no obvious robotic or clinical language."
+  },
+  "e9b56edbefb30f1b65206cd76a4befa50aacb447": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "0099c776f2f547b88d1bab64b7c2325a54eb0341": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "dc4d42e224556ae9804ad1e91a8478dd4ea62827": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "a480f59208cc591d155f235a2f528c154374809a": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "58692780e705862ef0a6274d76c8e5f2c352b9de": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "5da1aa7f582d7b2825bfb2ce5864129cd0231995": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "b45e33537c514b5f1317c86f8f16f9bd10d08aaf": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural diary entry with no unnatural robotic or templated language, nor does it contain clinical terms or grammar errors."
+  },
+  "86cf13dfbc8905af9e738850ac9a3a888d4685e3": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural Hebrew expression of avoidance, with no unnatural robotic or clinical language."
+  },
+  "d2688c59438f727c2b6798e2d4a678b77fde59a0": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal statement about sleep disturbance."
+  },
+  "55aca324add3303aeb0f8377316440534c2b2d64": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues, it's a normal tweet."
+  },
+  "e4871cf9a9d92ed7f1775c4db9b2ace71001af4b": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural Hebrew tweet with no unnatural robotic or clinical language, and the phrasing is typical of everyday conversation."
+  },
+  "35259fdb7735381568b1bb96bb126c4dbcdd3e1d": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or grammar error issues."
+  },
+  "779ac7425400d8769e21690aaa8cf0468abad877": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal statement with no robotic or clinical language."
+  },
+  "7ffeb82426532cc7362f5ea1444ca8179694cc13": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "35594bcb8251daa1796b3392ebcc900d3bda3906": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "db8f4b7fccfdea44146ed745d348f6d902ab21c1": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal diary entry with no robotic or unnatural phrasing."
+  },
+  "d06ad2ebb17cc74da50f003273c634a41d513722": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal account of sleep disturbance and hypervigilance, with no obvious issues or red flags."
+  },
+  "9e684de1f84330bf310a3de9bef60b9dd9375c4d": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal statement with no robotic or clinical language."
+  },
+  "8ccf93a4fbf32c98bd02799354d9d9a9bcabf18d": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "725a32d245ae810770cdab9dc41b7930646daa61": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "ca62df15e05f0c30f85ea4ebed6962caa8e9608a": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "a0bb59f3384f6384f2e05e77087691d5009518cc": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal statement about having trouble sleeping."
+  },
+  "198f867ed4b6a5bdc4cb7e389122c0d40992a85c": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or grammar error issues."
+  },
+  "158a65dbb3b80b2b6f8186b338e2baa06bc27964": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor is it a literal translation from English, nor does it contain clinical terms or grammar errors. It appears to be a personal reflection with emotional tone."
+  },
+  "6c6e745320d28ef12a23965b949489be369538f7": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "9d9874b63e35ecd28258be564e88912eec6094bb": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor is it a literal translation from English."
+  },
+  "611b2b023b5a5c3902953f6e94b6a86fdd2d55a1": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "cfb9cf004a5e35fac82ec786a6318780416d8f42": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "916359f2dde9e5c27c6debefece6b4ee462ad101": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal account of the author's experiences with sleep disturbance and intrusive memories."
+  },
+  "554aaa01cf0f1363033d82d68970433eccbe6dd8": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "4ab6c921bda5e9d4a0e878cd0e204ecd899faf5a": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "ea46c41cc25e82458f15ed919b39fa0a7efee006": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or grammar error issues."
+  },
+  "df20bd6982cf64c23a69b50e8727978ae956306d": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "691f8debfc5a669e0453fe27af280d8607957706": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor is it a literal translation from English."
+  },
+  "9786105dd4d0237beef727b0874926702e65b978": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural diary entry with personal thoughts and emotions, without any unnatural robotic or clinical language."
+  },
+  "145bc9e0114a02f2d419524163f8b11e331a3799": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural diary entry with no unnatural robotic or templated language, nor does it contain clinical terms or grammar errors."
+  },
+  "9852890444b2bb2a8f78331d7f66da7b781bdc19": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor is it a literal translation from English."
+  },
+  "a7b9ee1fb5f18595cc054db0d506372c29e9c822": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor is it a literal translation from English."
+  },
+  "720c761eb748772065af39e2ad830c0089563eea": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal statement with no robotic or clinical language."
+  },
+  "a79a7d6dd9ceb5bbcc48374a48e800b38af7069f": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural Hebrew expression of avoidance behavior, with no unnatural robotic or clinical language."
+  },
+  "ab95090c30854e55ba273980c3d43ec9de9c9b35": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a genuine expression of anger and frustration, with no unnatural robotic or clinical language."
+  },
+  "935a6fe4316954665d43af21add6084e37b055de": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal diary entry with no robotic or unnatural phrasing. The Hebrew language usage is also normal."
+  },
+  "221fa6b599828601c3cd1bd63615ab24e25e2fc1": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural conversation on WhatsApp, with no obvious robotic or clinical language."
+  },
+  "2e143efdf565a3d29f7b155b216a852fd418aca2": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal account of someone's experience, with no robotic or unnatural phrasing."
+  },
+  "f588a27e4c50561ae0cc4a18f6328cd908d1c8a2": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain unnatural robotic language, nor is it a literal translation from English."
+  },
+  "7baa01ee95fba5ca9008ead4585d27d48fc690c3": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural conversation between two people, with no unnatural robotic or clinical language."
+  },
+  "8b6b20381ecfbf4a7dcd5b13d0f8c32a905ed68a": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal diary entry with no unnatural robotic or clinical language."
+  },
+  "64650d33e71786cf5dcb6ec5689b8f65857a6205": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural diary entry with no robotic or unnatural phrasing, and does not contain any clinical terms or invented Hebrew words."
+  },
+  "6860a404f8b75a88d74c7d5d16a5a67d4c29a0e5": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural diary entry with no robotic or unnatural phrasing, and does not contain any clinical terms or invented Hebrew words."
+  },
+  "fc47942018ad2f879a059121ba6ff92695ec45c3": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or grammar error issues."
+  },
+  "7994f35be9f08019c150d12146b430d839739d22": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "bc5603c098f8c4ed0bd5ce3cd1fad3f92c144957": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text appears to be a natural, personal statement with no robotic or unnatural phrasing."
+  },
+  "1c7d8f8a51f1574b729a75c286e6bd7c31c9c9ff": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  },
+  "89ca83cd70f570117d53647cf4eb36795c0846f9": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any issues that would lead to rejection."
+  },
+  "4d498f1c2ca7bae818d357e6414aa3756502e16a": {
+    "verdict": "ACCEPT",
+    "failure_codes": [],
+    "reasoning": "The text does not contain any unnatural robotic, translationese, clinical leak, or label mismatch issues."
+  }
+}
